@@ -1,0 +1,21 @@
+# requirements.txt
+# Core dependencies for payment investigation system
+pydantic
+fastapi
+uvicorn
+python-dotenv
+requests
+email-validator
+openai
+streamlit
+matplotlib
+pandas
+scipy
+scikit-learn
+beautifulsoup4
+lxml
+pytest
+pytest-cov
+flask
+gunicorn
+sqlalchemy
